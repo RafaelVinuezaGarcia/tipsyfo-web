@@ -1,0 +1,11 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #0E1419; color: #EAF6FA; font: 17px/1.6 Inter, system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+header { display: flex; align-items: center; gap: 1rem; }
+header img { width: 64px; height: 64px; }
+h1 { margin: 0; font-size: 2rem; background: linear-gradient(90deg, #22D3EE, #6366F1); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { margin-top: 2.25rem; font-size: 1.2rem; }
+a { color: #22D3EE; }
+.card { margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: 12px; background: #18222B; }
+.lang { float: right; font-size: 0.9rem; }
+footer { margin-top: 3rem; font-size: 0.85rem; color: #9FB3BF; }
