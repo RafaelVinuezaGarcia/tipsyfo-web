@@ -11,7 +11,7 @@
 <main>
   <a class="lang" href="es/privacy.html">Español</a>
   <header><img src="logo.svg" alt=""><h1>Privacy policy</h1></header>
-  <p>Last updated: 18 December 2026. This policy covers Tipsyfo, a desktop music player that runs on your computer (<a href="./">home page</a>).</p>
+  <p>Last updated: 19 December 2026. This policy covers Tipsyfo, a desktop music player that runs on your computer (<a href="./">home page</a>).</p>
 
   <h2>In short</h2>
   <p>Tipsyfo has no servers, accounts, ads or analytics. Everything it does happens on your computer. If you connect a Google account, Tipsyfo talks directly to Google to read your music and save your exports, and nothing else.</p>
@@ -22,19 +22,20 @@
     <li><strong>Google user data</strong>, only if you connect a Google account:
       <ul>
         <li>Your name and email address, to show which account is connected.</li>
-        <li>The names and details of the files and folders in your Google Drive (permission <code>drive.readonly</code>), so you can choose a music folder, and the content of the audio files in the folders you add, so Tipsyfo can read their details and play them.</li>
-        <li>The files Tipsyfo creates in your Drive, such as a <code>.tipsyfo</code> export (permission <code>drive.file</code>), and the exports you choose to import.</li>
+        <li>The names and details of the files and folders in your Google Drive, so you can choose a music folder or a folder to save an export in, and the content of the audio files in the folders you add, so Tipsyfo can read their details and play them.</li>
+        <li>The <code>.tipsyfo</code> exports you save in a folder of your Drive, and the ones you choose to import.</li>
       </ul>
+      <p>Tipsyfo asks Google for access to your Drive (permission <code>drive</code>) so it can save exports in any folder you choose. It uses that access only to read files and to create new ones: it never changes, moves or deletes any file or folder in your Drive.</p>
     </li>
   </ul>
 
   <h2>How it is used</h2>
-  <p>Google user data is used only to provide the features you see in Tipsyfo: browsing your Drive to pick a music folder, scanning and playing the songs in it, and exporting or importing your setup. Tipsyfo never changes or deletes your files in Drive.</p>
+  <p>Google user data is used only to provide the features you see in Tipsyfo: browsing your Drive to pick a music folder, scanning and playing the songs in it, and exporting or importing your setup. Tipsyfo never changes, moves or deletes your files in Drive.</p>
 
   <h2>Storage</h2>
   <ul>
     <li>The sign-in (a Google refresh token) is kept in your system's credential store (Windows Credential Manager or the Linux Secret Service), never in a plain file.</li>
-    <li>Songs from Drive may be kept in a cache folder on your computer so they play without internet. The cache has a size limit and you can empty it.</li>
+    <li>Songs from Drive may be kept in a cache folder on your computer so they play without internet. The cache keeps up to 2 GB; the songs played longest ago are deleted first.</li>
   </ul>
 
   <h2>Sharing</h2>
